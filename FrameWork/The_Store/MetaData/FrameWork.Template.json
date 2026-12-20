@@ -21,7 +21,7 @@
 					"Book": {
 						"Id": "Type",
 						"Type": ["Name", "Label", "Description"],
-						"Name": ["UnderStanding", "Invention", "Gods", "Faith", "Love", "Family", "Support", "Prophecy", "Prime Directives", "Justice", "Plan", "Resistance"],
+						"Name": ["Understanding", "Language", "Birth", "Faith", "Love", "Family", "Support", "Personality", "Morality", "Law", "Universal Plan", "Resistance"],
 						"Label": ["AAA", "BBB", "000", "111", "222", "333", "444", "555", "666", "777", "888", "999"],
 						"Description": ["", "", "", "", "", "", "", "", "", "", "", ""]
 					},
