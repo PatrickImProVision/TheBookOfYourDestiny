@@ -1,13 +1,13 @@
 {
 		"Store": {
 			"Name": "SilverBooks",
-			"Label": "The E-Book Store"
-			"Slogan": "Speak Silver And Do Gold."
+			"Label": "The E-Book Store",
+			"Slogan": "Speak Silver And Do Gold.",
 			"Description": "A Collection Of Amazing Books Which You Want To Read.",
 			"Book": {
 				"Cover": {
 					"Label": ["T", "T", "T"],
-					"Colour": []
+					"Colour": [],
 					"Title": "",
 					"SubTitle": "",
 					"Description": "",
