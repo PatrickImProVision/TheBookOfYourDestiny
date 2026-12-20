@@ -12,7 +12,7 @@
       "Steps": ["AAA","AAB","AA0","AA1","AA2","AA3","AA4","AA5","AA6","AA7","AA8","AA9"]
     },
     "FlagStones": {
-      "A": {"Name":"The Book Of Your Understanding","Fundamental":"Author"},
+      "A": {"Name":"The Book Of Your Understanding","Fundamental":"Development"},
       "B": {"Name":"The Book Of Your Language","Fundamental":"Bible"},
       "0": {"Name":"The Book Of Your Birth","Fundamental":"Power"},
       "1": {"Name":"The Book Of Your Faith","Fundamental":"Trust"},
@@ -20,7 +20,7 @@
       "3": {"Name":"The Book Of Your Children","Fundamental":"Aspiration"},
       "4": {"Name":"The Book Of Your Support","Fundamental":"Determination"},
       "5": {"Name":"The Book Of Your Personality","Fundamental":"Attributes"},
-      "6": {"Name":"The Book Of Your Morality","Fundamental":"Good"},
+      "6": {"Name":"The Book Of Your Morality","Fundamental":"Prime Directives"},
       "7": {"Name":"The Book Of Your Law","Fundamental":"Promise"},
       "8": {"Name":"The Book Of Your Universal Plan","Fundamental":"Time"},
       "9": {"Name":"The Book Of Your Resistance","Fundamental":"Evil"}
