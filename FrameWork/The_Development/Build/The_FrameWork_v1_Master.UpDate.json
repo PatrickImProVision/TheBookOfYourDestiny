@@ -1,0 +1,1941 @@
+{
+	"FrameWork": {
+		"Name": "DestinyOS",
+		"Description": "Micro‑Bible MVC FrameWork For Destiny Operating System v1.",
+		
+		"Version": {
+			"Number": "1.0.0",
+			"Type": "Master",
+			"Created": "14-01-2026",
+			"Notes": "Initial Schema Definition"
+		},
+		
+		"MetaData": {
+			"Book": {
+				"Description": "My Book Will Bring: Heritage, Direction, Faith, Hope, Potential, Dreams, Story, Assurance",
+				"Note": "“Walk with me, and you’ll rediscover what is yours, what lifts you, and what you’re capable of becoming.”",
+				"PurPose": "Teach Life Direction(The Universal Language Of Creation)",
+				"Size": "A5",
+				"FrontPage": "Presentation",
+				"Genre": {
+					"Category": "Spiritual"
+				},
+				"Author": {
+					"ArtName": "Patrick ImProVision",
+					"BrandName": "ImProVision Man",
+					"RealName": "Lukas Stribrny"
+				},
+				"TarGetAudience": "EveryOne",
+				"SupportedContent": "Collection",
+				"Content": "Presentation"
+			},
+			"Company": "SilverSoft",
+			"Licence": "MIT"
+		},
+		
+		"Language": {
+			"Name": "Universal",
+			"Description": "The Universal Language Is The Language Of Cosmos, Because It Includes EveryThing That Was Ever Created.",
+			"Parameter": {
+				"Name": "Defined",
+				"Type": ["Attribute", "Object"],
+				"Index": ["Language", "Symbol", "Colour", "Id", "FrameWork", "TriLogy", "OntoLogy"],
+				"CanonicalOrder": true
+			},
+			
+			"Attribute": {
+				"Language": {
+					"Type": ["Foundation", "FundamentalMap", "BookQuestion", "Rules", "Conditions", "Statements"]
+				},
+				"Symbol": {
+					"Type": ["Alphabet", "Number"]
+				},
+				"Colour": {
+					"Type": ["White", "Blue", "Red", "Green", "Black"]
+				},
+				"Id": {
+					"Type": ["A", "B", "0", "1", "2", "3", "4", "5", "6", "7", "8", "9"]
+				},
+				"FrameWork": {
+					"Type": ["Language", "Book", "MileStone"]
+				},
+				"TriLogy": {
+					"Type": ["Why", "How", "When"]
+				},
+				"OntoLogy": {
+					"Type": ["Idea", "Base", "Fundamental", "Home", "Amount", "Heritage", "Knowledge", "Achievement", "Guide", "Story", "Personality", "LeaderShip"]
+				}
+			},
+			
+			"Object": {
+				"Language": {
+					"Foundation": {
+						"A": "Book",
+						"B": "Language",
+						"0": "Birth",
+						"1": "Faith",
+						"2": "Love",
+						"3": "Family",
+						"4": "Support",
+						"5": "Personality",
+						"6": "Morality",
+						"7": "Law",
+						"8": "Plan",
+						"9": "Death"
+					},
+					"FundamentalMap": {
+						"BookIdentity": {
+							"LeaderShip": {
+								"A": "The Author",
+								"B": "The Pleader",
+								"0": "The Child",
+								"1": "The Servant",
+								"2": "The Lover",
+								"3": "The Leader",
+								"4": "The Master",
+								"5": "The Man",
+								"6": "The Bishop",
+								"7": "The Knight",
+								"8": "The Lord",
+								"9": "The King"
+							},
+							"Personality": {
+								"A": "The Smart Man",
+								"B": "The Linguist Man",
+								"0": "The Yes Man",
+								"1": "The FaithFull Man",
+								"2": "The Gentle Man",
+								"3": "The Family Guy",
+								"4": "The Talented Man / The Business Man",
+								"5": "The Action Man",
+								"6": "The Pure Man",
+								"7": "The Holy Man",
+								"8": "The Wise Man",
+								"9": "The Strong Man"
+							},
+							"Character": {
+								"A": "The Author Of The Book",
+								"B": "The Pleader Of The Language",
+								"0": "The Child Of The Destiny",
+								"1": "The Servant Of The Faith",
+								"2": "The Lover Of The FriendShip",
+								"3": "The Leader Of The Family",
+								"4": "The Master Of The Art",
+								"5": "The Man Of The Action",
+								"6": "The Bishop Of The Sermon",
+								"7": "The Knight Of The Right",
+								"8": "The Lord Of The Time",
+								"9": "The King Of EveryThing"
+							},
+							"FlagStone": {
+								"A": "The Creator Of The Story And Wisdom",
+								"B": "The Pleader Of The Language And Invention",
+								"0": "The God Of The Birth And Heritage",
+								"1": "The Servant Of The Faith And Physics",
+								"2": "The Lover Of The Love And Design",
+								"3": "The Leader Of The Family And Aspiration",
+								"4": "The Master Of The Support And Determination",
+								"5": "The Man Of The Existence And Personality",
+								"6": "The Bishop Of The Good And Life",
+								"7": "The Knight Of The Rules And Justice",
+								"8": "The Lord Of The Decisions And Plan",
+								"9": "The King Of The Evil And Death"
+							}
+						},
+						"BookPhysicalAttributes": {
+							"A": "The Structure And Form",
+							"B": "The Vitality And Energy",
+							"0": "The ReGeneration And Growing",
+							"1": "The Believes And Trust",
+							"2": "The Emotion And Senses",
+							"3": "The ReProduction And Gender",
+							"4": "The UnderStanding And Talent",
+							"5": "The Existence And Personality",
+							"6": "The Good Desires And Needs",
+							"7": "The Assumption And AccountAbility",
+							"8": "The Decisions And Free Will",
+							"9": "The Resistance And DurAbility"
+						},
+						"BookBirth": {
+							"A": "The Author Birth And Heritage",
+							"B": "The Pleader Birth And Heritage",
+							"0": "The God Birth And Heritage",
+							"1": "The Servant Birth And Heritage",
+							"2": "The Lover Birth And Heritage",
+							"3": "The Leader Birth And Heritage",
+							"4": "The Master Birth And Heritage",
+							"5": "The Man Birth And Heritage",
+							"6": "The Bishop Birth And Heritage",
+							"7": "The Knight Birth And Heritage",
+							"8": "The Lord Birth And Heritage",
+							"9": "The King Birth And Heritage"
+						},
+						"BookFaith": {
+							"A": "Have Faith In The Book",
+							"B": "Have Faith In The Language",
+							"0": "Have Faith In The God Existence",
+							"1": "Have Faith In The God Love Life",
+							"2": "Have Faith In The Partner Love Life",
+							"3": "Have Faith In The Family Love Life",
+							"4": "Have Faith In The Support Love Life",
+							"5": "Have Faith In The Gift Life",
+							"6": "Have Faith In The Pure Life",
+							"7": "Have Faith In The Holy Life",
+							"8": "Have Faith In The Destined Life",
+							"9": "Have Faith In The After Life"
+						},
+						"BookLove": {
+							"A": "Love Your-Self And The Book",
+							"B": "Love Your-Self And The Language",
+							"0": "Love Your-Self And The Creation",
+							"1": "Love Your-Self And The God",
+							"2": "Love Your-Self And The Partner",
+							"3": "Love Your-Self And The Family",
+							"4": "Love Your-Self And The Support",
+							"5": "Love Your-Self And The Gift",
+							"6": "Love Your-Self And The Pure Life",
+							"7": "Love Your-Self And The Holy Life",
+							"8": "Love Your-Self And The Destiny Life",
+							"9": "Love Your-Self And The Strong Life"
+						},
+						"BookFamily": {
+							"A": "BeLong To Family TriAngle Of Enlighted People",
+							"B": "BeLong To Family TriAngle Of Linguists",
+							"0": "BeLong To Family TriAngle Of Holy God",
+							"1": "BeLong To Family TriAngle Of FaithFull People",
+							"2": "BeLong To Family TriAngle Of Lovers",
+							"3": "BeLong To Family TriAngle Of Families",
+							"4": "BeLong To Family TriAngle Of Workers",
+							"5": "BeLong To Family TriAngle Of Society",
+							"6": "BeLong To Family TriAngle Of Pure Pople",
+							"7": "BeLong To Family TriAngle Of Holy People",
+							"8": "BeLong To Family TriAngle Of Destined People",
+							"9": "BeLong To Family TriAngle Of Strong People"
+						},
+						"BookSupport": {
+							"A": "Study The Book Life And Work Towards The Destiny Plan",
+							"B": "Study The Language Life And Work Towards The Destiny Plan",
+							"0": "Study The God Life And Work Towards The Destiny Plan",
+							"1": "Study The FaithFull Life And Work Towards The Destiny Plan",
+							"2": "Study The Love Life And Work Towards The Destiny Plan",
+							"3": "Study The Family Life And Work Towards The Destiny Plan",
+							"4": "Study The Support Life And Work Towards The Destiny Plan",
+							"5": "Study The Gifted Life And Work Towards The Destiny Plan",
+							"6": "Study The Pure Life And Work Towards The Destiny Plan",
+							"7": "Study The Holy Life And Work Towards The Destiny Plan",
+							"8": "Study The Destined Life And Work Towards The Destiny Plan",
+							"9": "Study The Strong Life And Work Towards The Destiny Plan"
+						},
+						"BookLife": {
+							"A": "Be The Smart Man",
+							"B": "Be The Linguist",
+							"0": "Be The PowerFull Man",
+							"1": "Be The FaithFull Man",
+							"2": "Be The Gentle Man",
+							"3": "Be The Family Guy",
+							"4": "Be The Talented Man / Be The Business Man",
+							"5": "Be The Action Man",
+							"6": "Be The Pure Man",
+							"7": "Be The Holy Man",
+							"8": "Be The Wise Man",
+							"9": "Be The Strong Man"
+						},
+						"BookPureLife": {
+							"A": "Follow The Good Deeds Of The Book Life",
+							"B": "Follow The Good Deeds Of The Language Life",
+							"0": "Follow The Good Deeds Of The God Life",
+							"1": "Follow The Good Deeds Of The FaithFull Life",
+							"2": "Follow The Good Deeds Of The Love Life",
+							"3": "Follow The Good Deeds Of The Family Life",
+							"4": "Follow The Good Deeds Of The Support Life",
+							"5": "Follow The Good Deeds Of The Personal Life",
+							"6": "Follow The Good Deeds Of The Pure Life",
+							"7": "Follow The Good Deeds Of The Holy Life",
+							"8": "Follow The Good Deeds Of The Destined Life",
+							"9": "Follow The Good Deeds Of The Strong Life"
+						},
+						"BookHolyLife": {
+							"A": "Listen To The Law Of Book Codex",
+							"B": "Listen To The Law Of Universal Language",
+							"0": "Listen To The Law Of Government",
+							"1": "Listen To The Law Of Individuals",
+							"2": "Listen To The Law Of Couples",
+							"3": "Listen To The Law Of Families And Children",
+							"4": "Listen To The Law Of Support",
+							"5": "Listen To The Law Of Society",
+							"6": "Listen To The Law Of Alive Poeple",
+							"7": "Listen To The Law Of Lucky People",
+							"8": "Listen To The Law Of Chosen People",
+							"9": "Listen To The Law Of Death People"
+						},
+						"BookDestinyLife": {
+							"A": "Make Your-Self The Author",
+							"B": "Make Your-Self The Pleader",
+							"0": "Make Your-Self The Child With Destiny",
+							"1": "Make Your-Self The Servant",
+							"2": "Make Your-Self The Lover",
+							"3": "Make Your-Self The Leader",
+							"4": "Make Your-Self The Master",
+							"5": "Make Your-Self The Man",
+							"6": "Make Your-Self The Bishop",
+							"7": "Make Your-Self The Knight",
+							"8": "Make Your-Self The Lord",
+							"9": "Make Your-Self The King"
+						},
+						"BookStrongLife": {
+							"A": "Resist The Evil Enemy Of The Book Life",
+							"B": "Resist The Evil Enemy Of The Language Life",
+							"0": "Resist The Evil Enemy Of The God Life",
+							"1": "Resist The Evil Enemy Of The FaithFull Life",
+							"2": "Resist The Evil Enemy Of The Love Life",
+							"3": "Resist The Evil Enemy Of The Family Life",
+							"4": "Resist The Evil Enemy Of The Support Life",
+							"5": "Resist The Evil Enemy Of The Man's Life",
+							"6": "Resist The Evil Enemy Of The Pure Life",
+							"7": "Resist The Evil Enemy Of The Holy Life",
+							"8": "Resist The Evil Enemy Of The Destined Life",
+							"9": "Resist The Evil Enemy Of The Strong Life"
+						},
+						"BookFullStory": {
+							"A": "The Story Of The Author",
+							"B": "The Story Of The Pleader",
+							"0": "The Story Of The Child",
+							"1": "The Story Of The Servant",
+							"2": "The Story Of The Lover",
+							"3": "The Story Of The Leader",
+							"4": "The Story Of The Master",
+							"5": "The Story Of The Man",
+							"6": "The Story Of The Bishop",
+							"7": "The Story Of The Knight",
+							"8": "The Story Of The Lord",
+							"9": "The Story Of The King"
+						},
+						"BookKnowledge": {
+							"A": "The Knowledge Of The Author",
+							"B": "The Knowledge Of The Pleader",
+							"0": "The Knowledge Of The Child",
+							"1": "The Knowledge Of The Servant",
+							"2": "The Knowledge Of The Lover",
+							"3": "The Knowledge Of The Leader",
+							"4": "The Knowledge Of The Master",
+							"5": "The Knowledge Of The Man",
+							"6": "The Knowledge Of The Bishop",
+							"7": "The Knowledge Of The Knight",
+							"8": "The Knowledge Of The Lord",
+							"9": "The Knowledge Of The King"
+						}
+					},
+					"BookQuestion": {
+						"Rule": "If All Or Any Of Your Answers Are; I Do Not Know. 'Then The Book Of Your Destiny' Is Surely For You. Just Make Sure That You Do Not Answer Different Question With Same Response.",
+						"Idea_1": {
+							"A": {
+								"Author": "ImProVision Man",
+								"Description": "Who Is The Author?"
+							},
+							"B": {
+								"Language": "Language",
+								"Description": "What Is The Basic Element Of The Law That Is ApplicAble On EveryOnes Life?"
+							},
+							"0": {
+								"Birth": "God Had To Be Born",
+								"Description": "What Had To Happen Before Big Bang?"
+							},
+							"1": {
+								"Faith": "Faith",
+								"Description": "What Is The Name Of KeyWord That Is Based On Trust?"
+							},
+							"2": {
+								"Love": "Love and FreeDom",
+								"Description": "By What Thing You Must Rule Over People?"
+							},
+							"3": {
+								"Children": "Children",
+								"Description": "What Make The Family Complete?"
+							},
+							"4": {
+								"SupPort": "Study",
+								"Description": "What Do You Have To Do First Before You Get Work?"
+							},
+							"5": {
+								"Personality": "Personal Attributes",
+								"Description": "What Is The Gift Of Life That You Get By Evolution?"
+							},
+							"6": {
+								"Morality": "Angel",
+								"Description": "Who RePresents Him-Self As A Messanger Of Good News?"
+							},
+							"7": {
+								"Law": "ReDetermination Of Your Destiny",
+								"Description": "What Is Your Citizen Rights In Destiny?"
+							},
+							"8": {
+								"Plan": "Time And Space",
+								"Description": "What Is The Name Of Element That Can Not Be Missing, Because Of Existence?"
+							},
+							"9": {
+								"Death": "Hate",
+								"Description": "What Is The Name Of Feelings That Makes You To Do Evil Things?"
+							}
+						},
+						"Idea_2": {
+							"A": {
+								"Author": "",
+								"Description": ""
+							},
+							"B": {
+								"Language": "",
+								"Description": ""
+							},
+							"0": {
+								"Birth": "Gender",
+								"Description": "What Is The First Thing That You InHeritate?"
+							},
+							"1": {
+								"Faith": "Servant",
+								"Description": "What Is The First Person You Must Be In Gods Eyes?"
+							},
+							"2": {
+								"Love": "Love",
+								"Description": "What Is The Sense Of Life?"
+							},
+							"3": {
+								"Children": "Children",
+								"Description": "What Is The PurPose Of Life That You Will Live For?"
+							},
+							"4": {
+								"SupPort": "Through Art And Science",
+								"Description": "How Do You Find Your Interest And Skills?(Known As Talent)"
+							},
+							"5": {
+								"Personality": "Through Plan And Personality",
+								"Description": "How Do You Find Your Destiny?"
+							},
+							"6": {
+								"Morality": "Good",
+								"Description": "What Is The First Thing That You Must Do?"
+							},
+							"7": {
+								"Law": "",
+								"Description": ""
+							},
+							"8": {
+								"Plan": "",
+								"Description": ""
+							},
+							"9": {
+								"Death": "",
+								"Description": ""
+							}
+						},
+						"Idea_3": {
+							"A": {
+								"Author": "",
+								"Description": ""
+							},
+							"B": {
+								"Language": "",
+								"Description": ""
+							},
+							"0": {
+								"Birth": "",
+								"Description": ""
+							},
+							"1": {
+								"Faith": "",
+								"Description": "Do You Know; What Is (In) Your Destiny?"
+							},
+							"2": {
+								"Love": "",
+								"Description": "Do You Know; How To Find Your Destiny?"
+							},
+							"3": {
+								"Children": "",
+								"Description": "Do You Know; What Is The Type Of The Language That Is Used In Destiny?"
+							},
+							"4": {
+								"SupPort": "",
+								"Description": "How Would You; Define The Destiny?"
+							},
+							"5": {
+								"Personality": "",
+								"Description": "How Would You; Level The Destiny?(To Achieve Life Goal)"
+							},
+							"6": {
+								"Morality": "",
+								"Description": "Do You Know; What Is The God's Plan For You?"
+							},
+							"7": {
+								"Law": "",
+								"Description": "What Is The [1-10] Thing That God Wants You To Do?"
+							},
+							"8": {
+								"Plan": "",
+								"Description": ""
+							},
+							"9": {
+								"Death": "",
+								"Description": ""
+							}
+						}
+					},
+					"Rules": {
+						"A": "The Book And Attributes",
+						"B": "The Language And Invention",
+						"0": "The Birth And Heritage",
+						"1": "The Faith And Physics",
+						"2": "The Love And Design",
+						"3": "The Family And Aspiration",
+						"4": "The Support And Determination",
+						"5": "The Existence And Personality",
+						"6": "The Good And Life",
+						"7": "The Rules And Justice",
+						"8": "The Decisions And Plan",
+						"9": "The Evil And Death"
+					},
+					"Conditions": {
+						"A": "The UnderStanding And Development",
+						"B": "The Idea And Program",
+						"0": "The Creation And Potential",
+						"1": "The Trust And Proofs",
+						"2": "The Kindness And FriendShip",
+						"3": "The Children And Care",
+						"4": "The Art And Business",
+						"5": "The Character And Prophecy",
+						"6": "The Behaviours And Improvements",
+						"7": "The Rights And Promises",
+						"8": "The Time And Progress",
+						"9": "The Resistance And DurAbility"
+					},
+					"Statements": {
+						"A": "UnderStand Your Author",
+						"B": "Learn Your Language",
+						"0": "Accept Your Destiny",
+						"1": "Find Your Believes",
+						"2": "Seek Your Love",
+						"3": "Care Your Children",
+						"4": "Master Your Carrier",
+						"5": "Be Your-Self",
+						"6": "Listen Your Codex",
+						"7": "Keep Your Promises",
+						"8": "Follow Your Heart",
+						"9": "Fight Your Future"
+					}
+				},
+				
+				"Symbol": {
+					"Alphabet": {
+						"Name": ["A","B","C","D","E","F","G","H","I","J","K","L","M","N","O","P","Q","R","S","T","U","V","W","X","Y","Z"],
+						"Files": ["The_Language/The_Symbol_A.png", "The_Language/The_Symbol_B.png", "The_Language/The_Symbol_C.png", "The_Language/The_Symbol_D.png", "The_Language/The_Symbol_E.png", "The_Language/The_Symbol_F.png", "The_Language/The_Symbol_G.png", "The_Language/The_Symbol_H.png", "The_Language/The_Symbol_I.png", "The_Language/The_Symbol_J.png", "The_Language/The_Symbol_K.png", "The_Language/The_Symbol_L.png", "The_Language/The_Symbol_M.png",
+								"The_Language/The_Symbol_N.png", "The_Language/The_Symbol_O.png", "The_Language/The_Symbol_P.png", "The_Language/The_Symbol_Q.png", "The_Language/The_Symbol_R.png", "The_Language/The_Symbol_S.png", "The_Language/The_Symbol_T.png", "The_Language/The_Symbol_U.png", "The_Language/The_Symbol_V.png", "The_Language/The_Symbol_W.png", "The_Language/The_Symbol_X.png", "The_Language/The_Symbol_Y.png", "The_Language/The_Symbol_Z.png"]
+					},
+					"Number": {
+						"Name": ["0","1","2","3","4","5","6","7","8","9"],
+						"Files": ["The_Language/The_Symbol_0.png", "The_Language/The_Symbol_1.png", "The_Language/The_Symbol_2.png", "The_Language/The_Symbol_3.png", "The_Language/The_Symbol_4.png",
+								"The_Language/The_Symbol_5.png", "The_Language/The_Symbol_6.png", "The_Language/The_Symbol_7.png", "The_Language/The_Symbol_8.png", "The_Language/The_Symbol_9.png"]
+					}
+				},
+				"Colour": {
+					"Rule": "Three Colour Scheme must be used on Each Following Collection Name to Match the content inside the collection.",
+					"Condition": "The Colour Must Be Kept In Order According To The Colour Number. Example : 1,2,4 Instead Of 2,1,4 Or Any That Fits(random selection). So that The Reader UnderStands The Content.",
+					"0": {
+						"Name": "White",
+						"Meaning": ["Good", "Life", "Innocence"],
+						"Expression": "The Good Deeds, Innocence And Justice Of Person Who Lives A Virgin Life",
+						"Description": "Everything Starts With Innocence And Purity, As It Is The Foundation Of All Creation And Potential."
+					},
+					"1": {
+						"Name": "Blue",
+						"Meaning": ["Ideas", "Knowledge", "Wisdom"],
+						"Expression": "The Ideas And Knowledge Of A Person Who Lives A Life Leaded By Understanding To Make Him-Self WisDom Life.",
+						"Description": "The Thoughts And Ideas Form The Basis Of Knowledge, Enabling Us To Create New Concepts And Understand The World Around Us."
+					},
+					"2": {
+						"Name": "Red",
+						"Meaning": ["Love", "Kindness", "Compassion"],
+						"Expression": "The Love And Humanity Of A Person Who Lives A Love Life.",
+						"Description": "The Love And Kindness Are Essential Emotions That Connect Us To Other People And Everything Else In Life."
+					},
+					"3": {
+						"Name": "Green",
+						"Meaning": ["Law", "Rights", "Justice"],
+						"Expression": "The Rights And Orders Of A Person Who Listens To The Law To Get His Green Flag And Living Good Life.",
+						"Description": "The Achievement Of Justice And Fairness Is Vital For Maintaining Order And Ensuring That Everyone's Rights Are Respected."
+					},
+					"4": {
+						"Name": "Black",
+						"Meaning": ["Evil", "Death", "Guilt"],
+						"Expression": "The Evil Deeds, Temptation And Hate Of A Person Who Lives A Evil Life.",
+						"Description": "The Evil Actions Could Leads To Death And As A Human Race, We Must Learn To Recognise Such Behaviours To Avoid Them."
+					}
+				},
+				"Id": {
+					"Name": "Type",
+					"CanonicalOrder": true
+					
+				},
+				"FrameWork": {
+					"Rule": "Each Sequence Represent One Destiny.",
+					"Language": {
+						"Name": "SystemDirection",
+						"Description": "Language Structural Indexing.",
+						"Order": ["Rule", "Condition", "Statement"],
+						"Index": ["Language", "Rule", "Condition", "Statement"],
+						"Rule": ["A","B","0","1","2","3","4","5","6","7","8","9"],
+						"Condition": ["A","B","0","1","2","3","4","5","6","7","8","9"],
+						"Statement": ["A","B","0","1","2","3","4","5","6","7","8","9"]
+					},
+					"Book": {
+						"Name": "StoryDirection",
+						"Description": "Book Structural Indexing.",
+						"Order": ["Topic", "Chapter", "Page"],
+						"Index": ["Book", "Topic", "Chapter", "Page"],
+						"Topic": ["A","B","0","1","2","3","4","5","6","7","8","9"],
+						"Chapter": ["A","B","0","1","2","3","4","5","6","7","8","9"],
+						"Page": ["A","B","0","1","2","3","4","5","6","7","8","9"]
+					},
+					"MileStone": {
+						"Name": "UserDirection",
+						"Description": "User MileStone Indexing.",
+						"Order": ["FlagStone", "HillStone", "StepStone"],
+						"Index": ["MileStone", "FlagStone", "HillStone", "StepStone"],
+						"FlagStone": ["A","B","0","1","2","3","4","5","6","7","8","9"],
+						"HillStone": ["A","B","0","1","2","3","4","5","6","7","8","9"],
+						"StepStone": ["A","B","0","1","2","3","4","5","6","7","8","9"]
+					}
+				},
+				"TriLogy": {
+					"Rule": "The TriLogy must be Applied all over the Books to answer the Question Of Life.",
+					"Why": "Explains Purpose",
+					"How": "Explains Process",
+					"When": "Explains Progression"
+				},
+				"OntoLogy": {
+					
+					"Idea": {
+						"Before": {
+							"A" : "A means Attributes",
+							"B" : "B means Program",
+							"0" : "Zero means God",
+							"1" : "One means Loneliness",
+							"2" : "Two means Love",
+							"3" : "Three means Family",
+							"4" : "Four means Shelter",
+							"5" : "Five means Existence",
+							"6" : "Six means Angel",
+							"7" : "Seven means Heaven",
+							"8" : "Eight means Infinity",
+							"9" : "Nine means Devil"
+						},
+						"After": {
+							"A" : "A means Book",
+							"B" : "B means Language",
+							"0" : "Zero means God",
+							"1" : "One means Individuality",
+							"2" : "Two means Love",
+							"3" : "Three means Family",
+							"4" : "Four means Support",
+							"5" : "Five means Personality",
+							"6" : "Six means Angel",
+							"7" : "Seven means Heaven",
+							"8" : "Eight means Infinity",
+							"9" : "Nine means Devil"
+						}
+					},
+					
+					"Base": {
+						"Before": {
+							"A": "The UnderStanding And Development",
+							"B": "The Program And Language",
+							"0": "The Creation And Birth",
+							"1": "The Faith And Physics",
+							"2": "The Love And Design",
+							"3": "The Family And Aspiration",
+							"4": "The Support And Determination",
+							"5": "The Existence And Personality",
+							"6": "The Direction And Life",
+							"7": "The Rules And Justice",
+							"8": "The Decisions And Plan",
+							"9": "The Evil And Death"
+						},
+						"After": {
+							"A": "The UnderStanding And Development",
+							"B": "The Language And Invention",
+							"0": "The Birth And Heritage",
+							"1": "The Faith And Trust",
+							"2": "The Love And Design",
+							"3": "The Family And Aspiration",
+							"4": "The Support And Determination",
+							"5": "The Existence And Personality",
+							"6": "The Good And Life",
+							"7": "The Rules And Justice",
+							"8": "The Decisions And Plan",
+							"9": "The Evil And Death"
+						}
+					},
+					
+					"Fundamental": {
+						"Before": {
+							"A": "The Story And Wisdom",
+							"B": "The Language And Invention",
+							"0": "The Birth And Heritage",
+							"1": "The Faith And Physics",
+							"2": "The Love And Design",
+							"3": "The Family And Aspiration",
+							"4": "The Support And Determination",
+							"5": "The Existence And Personality",
+							"6": "The Good And Life",
+							"7": "The Rules And Justice",
+							"8": "The Decisions And Plan",
+							"9": "The Evil And Death"
+						},
+						"After": {
+							"A": "The Story And Wisdom",
+							"B": "The Language And Invention",
+							"0": "The Birth And Heritage",
+							"1": "The Faith And Physics",
+							"2": "The Love And Design",
+							"3": "The Family And Aspiration",
+							"4": "The Support And Determination",
+							"5": "The Existence And Personality",
+							"6": "The Good And Life",
+							"7": "The Rules And Justice",
+							"8": "The Decisions And Plan",
+							"9": "The Evil And Death"
+						}
+					},
+					
+					"Home": {
+						"Before": {
+							"A": "The Home Of The Books",
+							"B": "The Home Of The ReSearch",
+							"0": "The Home Of The God",
+							"1": "The Home Of The Loneliness",
+							"2": "The Home Of The Love",
+							"3": "The Home Of The Family",
+							"4": "The Home Of The Support",
+							"5": "The Home Of The Life",
+							"6": "The Home Of The Heaven",
+							"7": "The Home Of The God's Justice Office",
+							"8": "The Home Of The Eden",
+							"9": "The Home Of The Demons"
+						},
+						"After": {
+							"A": "The Home Of The Books",
+							"B": "The Home Of The ReSearch",
+							"0": "The Home Of The God",
+							"1": "The Home Of The Individuality",
+							"2": "The Home Of The Love",
+							"3": "The Home Of The Family",
+							"4": "The Home Of The Support",
+							"5": "The Home Of The Life",
+							"6": "The Home Of The Heaven",
+							"7": "The Home Of The Justice",
+							"8": "The Home Of The Eden",
+							"9": "The Home Of The Demons"
+						}
+					},
+					
+					"Amount": {
+						"Before": {
+							"A": "",
+							"B": "",
+							"0": "",
+							"1": "",
+							"2": "",
+							"3": "",
+							"4": "",
+							"5": "",
+							"6": "",
+							"7": "",
+							"8": "",
+							"9": ""
+						},
+						"After": {
+							"A": "Atom",
+							"B": "Entity",
+							"0": "DNA",
+							"1": "Single",
+							"2": "Couple",
+							"3": "Group",
+							"4": "Community",
+							"5": "Society",
+							"6": "KingDom",
+							"7": "Planet",
+							"8": "Solar System",
+							"9": "Galaxy"
+						}
+						,"Description": ["Fundamental attributes; the smallest definable properties that combine to form an Entity", "A structured “thing” defined by attributes; the conceptual or linguistic form that precedes biological encoding", "Encoded biological blueprint; less than a person but foundational to creating one", "One complete organism or person", "Two individuals forming a pair", "A small collection of individuals", "A larger, organized group with shared identity or locality", "A structured, complex collective of communities", "Civilizational or national scale; large organized human systems", "Entire world-scale system", "Multi‑planet system orbiting a star", "Vast cosmic structure containing many solar systems"]
+					},
+					
+					"Heritage": {
+						"Before": {
+							"A": "",
+							"B": "",
+							"0": "",
+							"1": "",
+							"2": "",
+							"3": "",
+							"4": "",
+							"5": "",
+							"6": "",
+							"7": "",
+							"8": "",
+							"9": ""
+						},
+						"After": {
+							"A": "The Formation And Structure",
+							"B": "The Vitality And Metabolism",
+							"0": "The Growing And ReGeneration",
+							"1": "The Beliefs And Trust",
+							"2": "The Emotions And Senses",
+							"3": "The ReProduction And Gender",
+							"4": "The UnderStanding And Talent",
+							"5": "The Existence And Personality",
+							"6": "The Good Desires And Needs",
+							"7": "The Assumption And AccountAbility",
+							"8": "The Decisions And Free Will",
+							"9": "The Resistance And DurAbility"
+						}
+					},
+					
+					"Knowledge": {
+						"Name": {
+							"Before": {
+								"A": "",
+								"B": "",
+								"0": "",
+								"1": "",
+								"2": "",
+								"3": "",
+								"4": "",
+								"5": "",
+								"6": "",
+								"7": "",
+								"8": "",
+								"9": ""
+							},
+							"After": {
+								"A": "Mother Language",
+								"B": "Mathematics",
+								"0": "Quantum Physics",
+								"1": "Computer Science",
+								"2": "Psychology And Emotional Intelligence",
+								"3": "Biology And ReProduction",
+								"4": "Chemistry",
+								"5": "Economics And Business Studies",
+								"6": "Art And Creative Design",
+								"7": "Engineering And Technology",
+								"8": "Philosophy And Critical Thinking"
+								,"9": ""
+							}
+						},
+						"Talent": {
+							"Before": {
+								"A": "",
+								"B": "",
+								"0": "",
+								"1": "",
+								"2": "",
+								"3": "",
+								"4": "",
+								"5": "",
+								"6": "",
+								"7": "",
+								"8": "",
+								"9": ""
+							},
+							"After": {
+								"A": "Communication And Expression",
+								"B": "Logic And Problem Solving",
+								"0": "Scientific Intuition And Discovery",
+								"1": "System Thinking And Programming",
+								"2": "Human Behaviour And Empathy",
+								"3": "Life Science And Understanding Of ReProduction",
+								"4": "Precision And Experimental Analysis",
+								"5": "Value Creation And Entrepreneurship",
+								"6": "Imagination And Creative Vision",
+								"7": "Judgment And Social Order",
+								"8": "Construction And Applied Innovation",
+								"9": "Wisdom And Deep Reasoning"
+							}
+						},
+						"Business": {
+							"Before": {
+								"A": "",
+								"B": "",
+								"0": "",
+								"1": "",
+								"2": "",
+								"3": "",
+								"4": "",
+								"5": "",
+								"6": "",
+								"7": "",
+								"8": "",
+								"9": ""
+							},
+							"After": {
+								"A": "Marketing Negotiation And StoryTelling",
+								"B": "Finance Engineering And Data Analysis",
+								"0": "Innovation Research And Scientific Development",
+								"1": "Software Development Automation And IT Services",
+								"2": "Human Resources Customer Relations And Leadership",
+								"3": "Healthcare Education And Family Services",
+								"4": "Pharmaceuticals Manufacturing And Food Science",
+								"5": "Business Management StartUps And Trade",
+								"6": "Branding Media Entertainment And Design",
+								"7": "Law Policy Administration And Governance",
+								"8": "Architecture Industry And Engineering",
+								"9": "Strategy Leadership And Research"
+							}
+						},
+						"Description": {
+							"Before": {
+								"A": "",
+								"B": "",
+								"0": "",
+								"1": "",
+								"2": "",
+								"3": "",
+								"4": "",
+								"5": "",
+								"6": "",
+								"7": "",
+								"8": "",
+								"9": ""
+							},
+							"After": {
+								"A": "The Language Of Expression And Communication.",
+								"B": "The Language Of Logic Numbers And Structures.",
+								"0": "The Language Of Creation Energy And Existence.",
+								"1": "The Language Of Systems Algorithms And Machines.",
+								"2": "The Language Of Human Behaviour And Emotions.",
+								"3": "The Language Of Life Biology And ReProduction.",
+								"4": "The Language Of Transformation Materials And Reactions.",
+								"5": "The Language Of Value Money Markets And Business.",
+								"6": "The Language Of Imagination Art And Creative Design.",
+								"7": "The Language Of Justice Rights Ethics And Society.",
+								"8": "The Language Of Construction Engineering And Technology.",
+								"9": "The Language Of Wisdom Meaning And Critical Thinking."
+							}
+						}
+					},
+					
+					"Achievement": {
+						"Before": {
+							"A": "",
+							"B": "",
+							"0": "",
+							"1": "",
+							"2": "",
+							"3": "",
+							"4": "",
+							"5": "",
+							"6": "",
+							"7": "",
+							"8": "",
+							"9": ""
+						},
+						"After": {
+							"A": "The UnderStanding And Development",
+							"B": "The Life And Program",
+							"0": "The Creation And Birth",
+							"1": "The Trust And Proofs",
+							"2": "The Love And FriendShip",
+							"3": "The Children And Care",
+							"4": "The Art And Business",
+							"5": "The Attributes And Prophecy",
+							"6": "The Behaviours And Improvements",
+							"7": "The Rights And Promises",
+							"8": "The Time And Progress",
+							"9": "The Resistance And Durability"
+						}
+					},
+					
+					"Guide": {
+						"Before": {
+							"A": "",
+							"B": "",
+							"0": "",
+							"1": "",
+							"2": "",
+							"3": "",
+							"4": "",
+							"5": "",
+							"6": "",
+							"7": "",
+							"8": "",
+							"9": ""
+						},
+						"After": {
+							"A": "The Bible Attributes",
+							"B": "The Bible Language",
+							"0": "The God Story",
+							"1": "The Jesus Teaching",
+							"2": "The Lover FriendShip",
+							"3": "The Leader Guide",
+							"4": "The Master Creation",
+							"5": "The Man Prophecy",
+							"6": "The Bishop Sermon",
+							"7": "The Knight Protection",
+							"8": "The Lord ReDetermination",
+							"9": "The King Governance"
+						}
+					},
+					
+					"Story": {
+						"Before": {
+							"A": "The Story Of The Creator",
+							"B": "The Story Of The Pleader",
+							"0": "The Story Of The God",
+							"1": "The Story Of The Servant",
+							"2": "The Story Of The Lover",
+							"3": "The Story Of The Leader",
+							"4": "The Story Of The Master",
+							"5": "The Story Of The Man",
+							"6": "The Story Of The Angel",
+							"7": "The Story Of The Knight",
+							"8": "The Story Of The Lord",
+							"9": "The Story Of The Devil"
+						},
+						"After": {
+							"A": "The Story Of The Author",
+							"B": "The Story Of The Pleader",
+							"0": "The Story Of The Child",
+							"1": "The Story Of The Servant",
+							"2": "The Story Of The Lover",
+							"3": "The Story Of The Leader",
+							"4": "The Story Of The Master",
+							"5": "The Story Of The Man",
+							"6": "The Story Of The Bishop",
+							"7": "The Story Of The Knight",
+							"8": "The Story Of The Lord",
+							"9": "The Story Of The King"
+						}
+					},
+					
+					"Personality": {
+						"Before": {
+							"A": "",
+							"B": "",
+							"0": "",
+							"1": "",
+							"2": "",
+							"3": "",
+							"4": "",
+							"5": "",
+							"6": "",
+							"7": "",
+							"8": "",
+							"9": ""
+						},
+						"After": {
+							"A": "The Smart Man",
+							"B": "The Linguist Man",
+							"0": "The Yes Man",
+							"1": "The FaithFull Man",
+							"2": "The Gentle Man",
+							"3": "The Family Guy",
+							"4": "The Talented Man | The Business Man",
+							"5": "The Action Man",
+							"6": "The Pure Man",
+							"7": "The Holy Man",
+							"8": "The Wise Man",
+							"9": "The Strong Man"
+						}
+					},
+
+					"LeaderShip": {
+						"Before": {
+							"A": "",
+							"B": "",
+							"0": "",
+							"1": "",
+							"2": "",
+							"3": "",
+							"4": "",
+							"5": "",
+							"6": "",
+							"7": "",
+							"8": "",
+							"9": ""
+						},
+						"After": {
+							"A": "The Author",
+							"B": "The Pleader",
+							"0": "The Child",
+							"1": "The Servant",
+							"2": "The Lover",
+							"3": "The Leader",
+							"4": "The Master",
+							"5": "The Man",
+							"6": "The Bishop",
+							"7": "The Knight",
+							"8": "The Lord",
+							"9": "The King"
+						},
+						"Description": {
+							"Before": {
+								"A": "",
+								"B": "",
+								"0": "",
+								"1": "",
+								"2": "",
+								"3": "",
+								"4": "",
+								"5": "",
+								"6": "",
+								"7": "",
+								"8": "",
+								"9": ""
+							},
+							"After": {
+								"A": "The Author Of The Book",
+								"B": "The Pleader Of The Language",
+								"0": "The Child Of The Destiny",
+								"1": "The Servant Of The Faith",
+								"2": "The Lover Of The Love",
+								"3": "The Leader Of The Family",
+								"4": "The Master Of The Art",
+								"5": "The Man Of The Character",
+								"6": "The Bishop Of The Will",
+								"7": "The Knight Of The Right",
+								"8": "The Lord Of The Time",
+								"9": "The King Of EveryThing"
+							}
+						}
+					}
+				}
+			}
+		},
+		
+		"Template": {
+			"Structure": {
+				"Type": {
+					"Name": ["Case", "Book", "Topic", "Chapter", "Page"]
+				}
+			},
+			"Rendering": {
+				"Case": {
+					"Type": "Book",
+					"Description": "The PreFormated Book Case",
+					"Size": "A5",
+					"Image": "The_Image/The_Logo.png",
+					"Formation": ["::BookLogo", "::BookName","::BookTitle","::AuthorName"],
+					"Style": ["Top-Center","Left","Left","Left"]
+				},
+				"Book": {
+					"Type": "Page",
+					"Description": "The PreFormated Page",
+					"Size": "A5",
+					"Formation": ["::BookName","::PageTitle","::PageContent","::PageDescription"],
+					"Style": ["Left","Center","Left","Left"]
+				},
+				"Page": {
+					"Type": "Page",
+					"Description": "The PreFormated Page",
+					"Size": "A5",
+					"Formation": ["::BookName","::PageTitle","::PageContent","::PageDescription"],
+					"Style": ["Left","Center","Left","Left"]
+				}
+			},
+			"Book": {
+				"Id": "Type",
+				"Topic": {
+					"Type": ["Book", "Language", "Index", "PreFace", "FlagStone", "FullStory", "Knowledge", "Gift", "BibleLegend", "LeaderShip"],
+					"Name": ["The Book", "The Language", "The Index", "The PreFace", "The FlagStone", "The FullStory", "The Knowledge", "The Gift", "The Bible Legend", "The LeaderShip"]
+				}
+			}
+		},
+		
+		"Case": {
+			"Cover": {
+				"Logo": "The_Image/The_Logo.png",
+				"LogoStyle": "Top,Center",
+				"Title": "The Book Of Your Destiny",
+				"SubTitle": "The Fundamental Stone Of Life",
+				"Description": "The Destiny Given By The Will Of God.",
+				"Collection": {
+					"Title": "The Book Of Your Destiny",
+					"SubTitle": "The Fundamental Stone Of Life",
+					"Description": "The Destiny Given By The Will Of God.",
+					"AuthorArtName": "Patrick ImProVision",
+					"AuthorBrandName": "ImProVision Man",
+					"AuthorRealName": "Lukas Stribrny",
+					"PurPose": "The Bible Of Life",
+					"Additional": {
+						"A": "The Book Of Your Understanding",
+						"B": "The Book Of Your Language",
+						"P": "The Book Of Your Business Plan",
+						"Q": "None"
+					},
+					"Standard": {
+						"0": "The Book Of Your Birth",
+						"1": "The Book Of Your Faith",
+						"2": "The Book Of Your Love",
+						"3": "The Book Of Your Children",
+						"4": "The Book Of Your Support",
+						"5": "The Book Of Your Personality",
+						"6": "The Book Of Your Morality",
+						"7": "The Book Of Your Law",
+						"8": "The Book Of Your Universal Plan",
+						"9": "The Book Of Your Resistance"
+					},
+					"BookType": {
+						"Before": {
+							"A": "The Book Attributes",
+							"B": "The Book Language",
+							"0": "The Book Birth",
+							"1": "The Book Faith",
+							"2": "The Book Love",
+							"3": "The Book Family",
+							"4": "The Book Support",
+							"5": "The Book Personality",
+							"6": "The Book Prime Directives",
+							"7": "The Book Rules",
+							"8": "The Book Destiny Plan",
+							"9": "The Book Resistance"
+						},
+						"After": {
+							"A": "The Book Attributes",
+							"B": "The Book Language",
+							"0": "The Book Birth",
+							"1": "The Book Faith",
+							"2": "The Book Love",
+							"3": "The Book Family",
+							"4": "The Book Support",
+							"5": "The Book Personality",
+							"6": "The Book Codex",
+							"7": "The Book Promise",
+							"8": "The Book Universal Plan",
+							"9": "The Book Resistance"
+						}
+					}
+				},
+				"BookTitle": {
+					"Before": {
+						"A": "The Book Of Your Destiny Development",
+						"B": "The Book Of Your Destiny Language",
+						"0": "The Book Of Your Birth",
+						"1": "The Book Of Your Faith",
+						"2": "The Book Of Your Love",
+						"3": "The Book Of Your Children",
+						"4": "The Book Of Your Support",
+						"5": "The Book Of Your Personality",
+						"6": "The Book Of Your Morality",
+						"7": "The Book Of Your Law",
+						"8": "The Book Of Your Universal Plan",
+						"9": "The Book Of Your Resistance"
+					},
+					"After": {
+						"A": "The Book Of Your Understanding",
+						"B": "The Book Of Your Language",
+						"0": "The Book Of Your Birth",
+						"1": "The Book Of Your Faith",
+						"2": "The Book Of Your Love",
+						"3": "The Book Of Your Children",
+						"4": "The Book Of Your Support",
+						"5": "The Book Of Your Personality",
+						"6": "The Book Of Your Morality",
+						"7": "The Book Of Your Law",
+						"8": "The Book Of Your Universal Plan",
+						"9": "The Book Of Your Resistance"
+					},
+					"BookDetail": {
+						"Before": {
+							"A": "The Fundamental Stone Of Life",
+							"B": "The Fundamental Stone Of Bible",
+							"0": "The Fundamental Stone Of Power",
+							"1": "The Fundamental Stone Of Trust",
+							"2": "The Fundamental Stone Of PurPose",
+							"3": "The Fundamental Stone Of Aspiration",
+							"4": "The Fundamental Stone Of Determination",
+							"5": "The Fundamental Stone Of Attributes",
+							"6": "The Fundamental Stone Of Good",
+							"7": "The Fundamental Stone Of Promise",
+							"8": "The Fundamental Stone Of Time",
+							"9": "The Fundamental Stone Of Evil"
+						},
+						"After": {
+							"A": "The Fundamental Stone Of Development",
+							"B": "The Fundamental Stone Of Bible",
+							"0": "The Fundamental Stone Of Power",
+							"1": "The Fundamental Stone Of Trust",
+							"2": "The Fundamental Stone Of PurPose",
+							"3": "The Fundamental Stone Of Aspiration",
+							"4": "The Fundamental Stone Of Determination",
+							"5": "The Fundamental Stone Of Attributes",
+							"6": "The Fundamental Stone Of Prime Directives",
+							"7": "The Fundamental Stone Of Promise",
+							"8": "The Fundamental Stone Of Time",
+							"9": "The Fundamental Stone Of Evil"
+						}
+					}
+				},
+				"BookHome": {
+					"Before": {
+						"A": "The Home Of The Books",
+						"B": "The Home Of The ReSearch",
+						"0": "The Home Of The God",
+						"1": "The Home Of The Lonelyness",
+						"2": "The Home Of The Love",
+						"3": "The Home Of The Family",
+						"4": "The Home Of The Support",
+						"5": "The Home Of The Life",
+						"6": "The Home Of The Angels",
+						"7": "The Home Of The God's Justice Office",
+						"8": "The Home Of The Eden",
+						"9": "The Home Of The Demons"
+					},
+					"After": {
+						"A": "The Home Of The Books",
+						"B": "The Home Of The ReSearch",
+						"0": "The Home Of The God",
+						"1": "The Home Of The Lonelyness",
+						"2": "The Home Of The Love",
+						"3": "The Home Of The Family",
+						"4": "The Home Of The Support",
+						"5": "The Home Of The Life",
+						"6": "The Home Of The Angels",
+						"7": "The Home Of The Justice",
+						"8": "The Home Of The Eden",
+						"9": "The Home Of The Demons"
+					}
+				},
+				"Note": "My Book Will Bring: Heritage, Direction, Faith, Hope, Potential, Learning, Dreams, Story, Assurance. Walk with me, and you’ll rediscover what is yours, what lifts you, and what you’re capable of becoming.",
+				"Content": {
+					"Type": ["Case", "Genre", "Book", "Language", "Index", "PreFace", "FlagStone", "FullStory", "Knowledge", "Gift", "BibleLegend", "LeaderShip"],
+					"Content": {
+						"Case": "The Book Visual Look",
+						"Genre": "The Genre Description",
+						"Book": "The Name Of The Book",
+						"Language": "The Description Of Language",
+						"Index": "The Points Of Content",
+						"PreFace": "The Short Welcoming Description Of Content",
+						"FlagStone": "The Show FlagStone Name And Where User Is",
+						"FullStory": "The Story Of A Person Achievement",
+						"Knowledge": "The Full Description Of Content",
+						"Gift": "The Promise Of Life By God",
+						"BibleLegend": "The Biblical Story To Confirm The Content",
+						"LeaderShip": "The Commandments To Accept"
+					}
+				}
+			}
+		},
+		
+		"Book": {
+			"A": {
+				"Content": {
+					"Type": ["Case", "Genre", "Book", "Language", "Index", "PreFace", "FlagStone", "FullStory", "Knowledge", "Gift", "BibleLegend", "LeaderShip"],
+					"Content": {
+						"Case": {
+							"Label": ["A", "A", "A"],
+							"Colour": [0, 1, 2],
+							"Colours": ["White", "Blue", "Red"],
+							"Title": "The Book Of Your Understanding",
+							"SubTitle": "The Fundamental Stone Of Development",
+							"Description": "The Story And WisDom Is About The Book Author And The Unique Idea Of A Very ValuAble Book Full Of Heritage."
+						},
+						"Genre": {
+							"Name": "Wisdom",
+							"Description": "Explores how you interpret reality and form inner clarity."
+						},
+						"Book": {
+							"Description": "The Story And WisDom Is About The Book Author And The Unique Idea Of A Very ValuAble Book Full Of HeritAble Destiny."
+						},
+						"Language": {
+							"Description": "A being of purity grows into a mind of insight and a heart of compassion. Their innocence becomes curiosity, their curiosity becomes understanding, and their understanding becomes love expressed through action. They embody the harmony of clarity, wisdom, and kindness — a creator who thinks with purity and loves with intention."
+						},
+						"Index": {
+							"Name": ["PreFace","FlagStone","FullStory","Knowledge","Gift","BibleLegend","LeaderShip"],
+							"Description": []
+						},
+						"PreFace": {
+							"Description": "This book is for the one who writes — who turns private insight into a public gift and accepts authorship as a form of service."
+						},
+						"FlagStone": {
+							"Description": "You stand where idea becomes manuscript: the desk, the discipline, and the decision to let your voice outlive a single season."
+						},
+						"FullStory": {
+							"Name": "The Story Of The Author",
+							"Description": "A creator moves from raw curiosity to disciplined craft, from doubt to a book that carries another person through a dark night. The author learns that heritage is not only blood — it is the sentence you leave behind."
+						},
+						"Knowledge": {
+							"Description": "Here lies the full map of authorship: voice, structure, revision, audience, and the ethics of influence — so your book remains both honest and kind."
+						},
+						"Gift": {
+							"Description": "The promise to the author is legacy with humility: your words may outlive you, yet they still serve rather than crown you."
+						},
+						"BibleLegend": {
+							"Description": "Scribes and teachers appear throughout sacred story — those who preserved words of life so a people could remember who they were in times of forgetting."
+						},
+						"LeaderShip": {
+							"Description": "Write with integrity: credit your sources, honour your reader’s time, and correct errors openly. Let clarity be kindness, and let ambition serve truth."
+						}
+					}
+				}
+			},
+			"B": {
+				"Content": {
+					"Type": ["Case", "Genre", "Book", "Language", "Index", "PreFace", "FlagStone", "FullStory", "Knowledge", "Gift", "BibleLegend", "LeaderShip"],
+					"Content": {
+						"Case": {
+							"Label": ["B", "B", "B"],
+							"Colour": [1, 2, 3],
+							"Colours": ["Blue", "Red", "Green"],
+							"Title": "The Book Of Your Language",
+							"SubTitle": "The Fundamental Stone Of Bible",
+							"Description": "The Language And Invention Is About The Bible Knowledge Of All ImPortant Attributes That Design The Universal Language Of The Destiny."
+						},
+						"Genre": {
+							"Name": "Expression",
+							"Description": "Reveals how your words shape identity, meaning, and connection."
+						},
+						"Book": {
+							"Description": "The Language And Invention Is About The Bible Knowledge Of All ImPortant Attributes That Design The Universal Language Of The Destiny."
+						},
+						"Language": {
+							"Description": "A seeker of knowledge discovers compassion, and through compassion learns the meaning of justice. Their ideas soften into empathy, and their empathy strengthens into moral structure. This person unites wisdom, love, and fairness — a balanced soul who understands deeply, feels genuinely, and acts righteously."
+						},
+						"Index": {
+							"Name": ["PreFace","FlagStone","FullStory","Knowledge","Gift","BibleLegend","LeaderShip"],
+							"Description": []
+						},
+						"PreFace": {
+							"Description": "This book treats language as invention and covenant — how words create worlds and how holy text anchors a universal grammar of destiny."
+						},
+						"FlagStone": {
+							"Description": "You stand between symbol and meaning, where colour, letter, and story converge into a language larger than any single tongue."
+						},
+						"FullStory": {
+							"Name": "The Story Of The Pleader",
+							"Description": "A student of words learns that naming is power, metaphor is bridge, and silence also speaks. The path winds through study, wonder, and the responsibility to speak peace."
+						},
+						"Knowledge": {
+							"Description": "These pages gather how attributes, archetypes, and scripture shape a shared vocabulary — a way to speak of destiny that many hearts can recognise."
+						},
+						"Gift": {
+							"Description": "You are promised that truthful language heals: it orders chaos, repairs relation, and lets strangers recognise themselves as kin."
+						},
+						"BibleLegend": {
+							"Description": "In the beginning was the Word — and across generations prophets, poets, and teachers guarded language so truth would not dissolve into noise."
+						},
+						"LeaderShip": {
+							"Description": "Speak to build: refuse gossip that burns, choose precision over humiliation, and let your vocabulary grow gentle as it grows strong."
+						}
+					}
+				}
+			},
+			"0": {
+				"Content": {
+					"Type": ["Case", "Genre", "Book", "Language", "Index", "PreFace", "FlagStone", "FullStory", "Knowledge", "Gift", "BibleLegend", "LeaderShip"],
+					"Content": {
+						"Case": {
+							"Label": ["0", "0", "0"],
+							"Colour": [0, 1, 3],
+							"Colours": ["White", "Blue", "Green"],
+							"Title": "The Book Of Your Birth",
+							"SubTitle": "The Fundamental Stone Of Power",
+							"Description": "The Birth And Heritage Are Based On The Idea That Life Begins As A Water‑Based Cell Containing The Fundamental Information Required For Evolution And Development."
+						},
+						"Genre": {
+							"Name": "Origins",
+							"Description": "Examines the foundational conditions and patterns you entered life with."
+						},
+						"Book": {
+							"Description": "The Birth And Heritage Are Based On The Idea That Life Begins As A Water‑Based Cell Containing The Fundamental Information Required For Evolution And Development."
+						},
+						"Language": {
+							"Description": "A soul begins in purity, guided by ideas that sharpen into wisdom, and eventually stands firm in justice. This person walks the world with a clean heart, a clear mind, and a disciplined respect for order. Their innocence fuels curiosity, their curiosity becomes knowledge, and their knowledge becomes a moral compass that protects both themselves and others."
+						},
+						"Index": {
+							"Name": ["PreFace","FlagStone","FullStory","Knowledge","Gift","BibleLegend","LeaderShip"],
+							"Description": []
+						},
+						"PreFace": {
+							"Description": "This book begins where you began — with origins, inheritance, and the quiet miracle of a living cell carrying the code of becoming."
+						},
+						"FlagStone": {
+							"Description": "You stand at the spring: the source of power that is not domination but generative life — water, memory, and the first yes to existence."
+						},
+						"FullStory": {
+							"Name": "The Story Of The God",
+							"Description": "A life unfolds from fragile beginnings through adaptation and choice, learning that heritage is both gift and question — DNA and story intertwined."
+						},
+						"Knowledge": {
+							"Description": "Here is the full picture of beginnings: biological foundations, family patterns, and the myths that cultures tell about where humans come from and why it matters."
+						},
+						"Gift": {
+							"Description": "You are promised belonging to the chain of life — not as a machine part but as a conscious participant in an ancient, unfolding story."
+						},
+						"BibleLegend": {
+							"Description": "Waters and breath, garden and calling — sacred narrative returns again and again to origins to remind us that beginnings carry both innocence and vocation."
+						},
+						"LeaderShip": {
+							"Description": "Honour your origins without being imprisoned by them: learn your history, heal what you can, and choose what you will pass forward."
+						}
+					}
+				}
+			},
+			"1": {
+				"Content": {
+					"Type": ["Case", "Genre", "Book", "Language", "Index", "PreFace", "FlagStone", "FullStory", "Knowledge", "Gift", "BibleLegend", "LeaderShip"],
+					"Content": {
+						"Case": {
+							"Label": ["1", "1", "1"],
+							"Colour": [0, 1, 4],
+							"Colours": ["White", "Blue", "Black"],
+							"Title": "The Book Of Your Faith",
+							"SubTitle": "The Fundamental Stone Of Trust",
+							"Description": "The Faith And Physics Are Both Important Parts Of Life, Because Trust And Reputation Rely On Beliefs And Evidence That Are Shared Across All Forms Of Existence."
+						},
+						"Genre": {
+							"Name": "Belief",
+							"Description": "Maps the structures that guide trust, devotion, and inner certainty."
+						},
+						"Book": {
+							"Description": "The Faith And Physics Are Both Important Parts Of Life, Because Trust And Reputation Rely On Beliefs And Evidence That Are Shared Across All Forms Of Existence."
+						},
+						"Language": {
+							"Description": "A being born in innocence and guided by knowledge eventually confronts the shadow of guilt and temptation. Their story is one of contrast: purity meeting corruption, wisdom battling inner darkness. This path represents the thinker who knows the difference between good and evil not by theory alone, but by surviving the pull of destructive choices and choosing to rise above them."
+						},
+						"Index": {
+							"Name": ["PreFace","FlagStone","FullStory","Knowledge","Gift","BibleLegend","LeaderShip"],
+							"Description": []
+						},
+						"PreFace": {
+							"Description": "This book explores faith and evidence together — how trust forms, breaks, and can be rebuilt where honesty meets mystery."
+						},
+						"FlagStone": {
+							"Description": "You stand at the threshold between doubt and devotion, where reputation and belief negotiate with experience."
+						},
+						"FullStory": {
+							"Name": "The Story Of The Servant",
+							"Description": "A thinker walks through questions that outgrow easy answers, discovering that faith is not the absence of tension but courage inside it."
+						},
+						"Knowledge": {
+							"Description": "These pages unite physics and metaphysics as partners: models, measurement, and the deep human need for meaning that data alone cannot satisfy."
+						},
+						"Gift": {
+							"Description": "You are promised that trustworthy faith does not fear inquiry — truth welcomes light, and devotion deepens when it faces the real world."
+						},
+						"BibleLegend": {
+							"Description": "From Abraham’s journey to Thomas’s honest doubt, scripture honours those who wrestle with God and still rise to walk toward promise."
+						},
+						"LeaderShip": {
+							"Description": "Build trust slowly, test claims fairly, and keep your word sacred. Let belief be humble enough to learn and strong enough to love."
+						}
+					}
+				}
+			},
+			"2": {
+				"Content": {
+					"Type": ["Case", "Genre", "Book", "Language", "Index", "PreFace", "FlagStone", "FullStory", "Knowledge", "Gift", "BibleLegend", "LeaderShip"],
+					"Content": {
+						"Case": {
+							"Label": ["2", "2", "2"],
+							"Colour": [0, 2, 3],
+							"Colours": ["White", "Red", "Green"],
+							"Title": "The Book Of Your Love",
+							"SubTitle": "The Fundamental Stone Of PurPose",
+							"Description": "The Love And Design Guide Us Through An Important Part Of Life, Because They Function As Fundamental Instructions That Help Us Share This Emotion And UnderStand Our Purpose."
+						},
+						"Genre": {
+							"Name": "Connection",
+							"Description": "Unpacks how you give, receive, and embody love in all forms."
+						},
+						"Book": {
+							"Description": "The Love And Design Guide Us Through An Important Part Of Life, Because They Function As Fundamental Instructions That Help Us Share This Emotion And UnderStand Our Purpose."
+						},
+						"Language": {
+							"Description": "A pure heart awakens into love, and that love matures into justice. This person begins life with innocence, discovers compassion as their guiding force, and ultimately becomes a protector of fairness. Their kindness is not naive — it is structured, principled, and aligned with the laws that keep harmony alive."
+						},
+						"Index": {
+							"Name": ["PreFace","FlagStone","FullStory","Knowledge","Gift","BibleLegend","LeaderShip"],
+							"Description": []
+						},
+						"PreFace": {
+							"Description": "This book speaks of love as design — emotion guided by purpose, and purpose warmed by compassion."
+						},
+						"FlagStone": {
+							"Description": "You stand where heart meets horizon: the purpose that love protects and the love that purpose must never freeze into cruelty."
+						},
+						"FullStory": {
+							"Name": "The Story Of The Lover",
+							"Description": "A life learns to give without losing self, to receive without hoarding, and to let affection mature into commitment that can carry weight."
+						},
+						"Knowledge": {
+							"Description": "Here love is studied as instruction and art: boundaries, expression, repair, and the design patterns that help intimacy endure."
+						},
+						"Gift": {
+							"Description": "You are promised that love rightly ordered becomes home — not possession, but mutual becoming where both souls can grow."
+						},
+						"BibleLegend": {
+							"Description": "Love is sung as law’s fulfilment, covenant’s heart, and the stubborn refusal to let the neighbour become a stranger."
+						},
+						"LeaderShip": {
+							"Description": "Choose kindness that keeps its backbone: protect the vulnerable, speak gently, and let love be patient without being naive."
+						}
+					}
+				}
+			},
+			"3": {
+				"Content": {
+					"Type": ["Case", "Genre", "Book", "Language", "Index", "PreFace", "FlagStone", "FullStory", "Knowledge", "Gift", "BibleLegend", "LeaderShip"],
+					"Content": {
+						"Case": {
+							"Label": ["3", "3", "3"],
+							"Colour": [0, 2, 3],
+							"Colours": ["White", "Red", "Green"],
+							"Title": "The Book Of Your Children",
+							"SubTitle": "The Fundamental Stone Of Aspiration",
+							"Description": "The Family And Aspiration Form Another Fundamental Condition, Where Reproduction Leads Us To Have Children And Gives Us A New Purpose In Life."
+						},
+						"Genre": {
+							"Name": "Legacy",
+							"Description": "Focuses on continuity, lineage, and what you pass forward."
+						},
+						"Book": {
+							"Description": "The Family And Aspiration Form Another Fundamental Condition, Where Reproduction Leads Us To Have Children And Gives Us A New Purpose In Life."
+						},
+						"Language": {
+							"Description": "A gentle spirit grows from purity into deep compassion, then channels that compassion into righteous action. They heal, they care, and they defend. Their innocence becomes empathy, and their empathy becomes the foundation of a just and balanced life."
+						},
+						"Index": {
+							"Name": ["PreFace","FlagStone","FullStory","Knowledge","Gift","BibleLegend","LeaderShip"],
+							"Description": []
+						},
+						"PreFace": {
+							"Description": "This book honours children, lineage, and the new purposes that arrive when life looks beyond the self."
+						},
+						"FlagStone": {
+							"Description": "You stand at the doorway of generations — aspiration written not only in personal goals but in who will remember your name."
+						},
+						"FullStory": {
+							"Name": "The Story Of The Leader",
+							"Description": "A family story stretches through hope and labour, teaching that reproduction is biology and continuity is moral imagination combined."
+						},
+						"Knowledge": {
+							"Description": "These pages weave family, aspiration, and legacy: what we owe the young, what we learn from them, and how purpose changes shape over time."
+						},
+						"Gift": {
+							"Description": "You are promised that what you nurture with patience may bloom beyond your sight — a living inheritance of values, not only genes."
+						},
+						"BibleLegend": {
+							"Description": "Blessings passed to children, warnings turned into wisdom, and the torch of faith carried by hands smaller than ours — the Bible returns often to the next generation."
+						},
+						"LeaderShip": {
+							"Description": "Invest in the young with time, not only advice: model repair, celebrate their questions, and leave them freedom to exceed you."
+						}
+					}
+				}
+			},
+			"4": {
+				"Content": {
+					"Type": ["Case", "Genre", "Book", "Language", "Index", "PreFace", "FlagStone", "FullStory", "Knowledge", "Gift", "BibleLegend", "LeaderShip"],
+					"Content": {
+						"Case": {
+							"Label": ["4", "4", "4"],
+							"Colour": [0, 1, 2],
+							"Colours": ["White", "Blue", "Red"],
+							"Title": "The Book Of Your Support",
+							"SubTitle": "The Fundamental Stone Of Determination",
+							"Description": "The Support And Determination Play A Major Role In Developing Knowledge, Where Art And Science Help You Identify Your Talent, Apply It In Business, And UnLock Your Potential."
+						},
+						"Genre": {
+							"Name": "Stability",
+							"Description": "Defines the systems, relationships, and energies that sustain you."
+						},
+						"Book": {
+							"Description": "The Support And Determination Play A Major Role In Developing Knowledge, Where Art And Science Help You Identify Your Talent, Apply It In Business, And UnLock Your Potential."
+						},
+						"Language": {
+							"Description": "A pure beginning evolves into a mind full of ideas and a heart full of love. This person unites thought and emotion, blending wisdom with compassion. Their life is a harmony of intellect and humanity — a creator who thinks clearly, feels deeply, and acts with sincerity."
+						},
+						"Index": {
+							"Name": ["PreFace","FlagStone","FullStory","Knowledge","Gift","BibleLegend","LeaderShip"],
+							"Description": []
+						},
+						"PreFace": {
+							"Description": "This book is about support systems and determination — how talent meets training, art meets science, and potential becomes practice."
+						},
+						"FlagStone": {
+							"Description": "You stand where gifts meet grind: mentors, tools, and the daily refusal to abandon the work when progress is invisible."
+						},
+						"FullStory": {
+							"Name": "The Story Of The Master",
+							"Description": "A builder learns to identify strength, borrow method, and sustain effort until skill becomes second nature and opportunity finds a prepared person."
+						},
+						"Knowledge": {
+							"Description": "Here support is mapped: learning design, business application, creative discipline, and the science of habit that unlocks capacity."
+						},
+						"Gift": {
+							"Description": "You are promised that determination paired with wise support turns talent from mood into craft — reliable, shareable, and free to grow."
+						},
+						"BibleLegend": {
+							"Description": "Craftsmen built the temple; stewards multiplied talents — sacred story honours those who strengthen others and finish what they begin."
+						},
+						"LeaderShip": {
+							"Description": "Seek mentors, teach what you learn, and measure progress without despising small gains. Let determination be patient as well as fierce."
+						}
+					}
+				}
+			},
+			"5": {
+				"Content": {
+					"Type": ["Case", "Genre", "Book", "Language", "Index", "PreFace", "FlagStone", "FullStory", "Knowledge", "Gift", "BibleLegend", "LeaderShip"],
+					"Content": {
+						"Case": {
+							"Label": ["5", "5", "5"],
+							"Colour": [0, 1, 2],
+							"Colours": ["White", "Blue", "Red"],
+							"Title": "The Book Of Your Personality",
+							"SubTitle": "The Fundamental Stone Of Attributes",
+							"Description": "The Existence And Personality Are Shaped By Both Good And Evil, Forming The Basis For Who You Become Through Physical Evolution And The Development Of Knowledge."
+						},
+						"Genre": {
+							"Name": "Identity",
+							"Description": "Describes your traits, tendencies, and behavioral architecture."
+						},
+						"Book": {
+							"Description": "The Existence And Personality Are Shaped By Both Good And Evil, Forming The Basis For Who You Become Through Physical Evolution And The Development Of Knowledge."
+						},
+						"Language": {
+							"Description": "A soul of innocence grows into a seeker of knowledge and a giver of love. Their wisdom softens their heart, and their heart humanizes their wisdom. They become a bridge between logic and kindness, shaping a life where understanding and compassion walk hand in hand."
+						},
+						"Index": {
+							"Name": ["PreFace","FlagStone","FullStory","Knowledge","Gift","BibleLegend","LeaderShip"],
+							"Description": []
+						},
+						"PreFace": {
+							"Description": "This book studies personality as architecture — traits, tensions, and the moral drama of becoming who you are."
+						},
+						"FlagStone": {
+							"Description": "You stand before the mirror of attributes: virtues and vices braided, evolution and choice arguing in the same skin."
+						},
+						"FullStory": {
+							"Name": "The Story Of The Man",
+							"Description": "A self discovers patterns, names shadows, and learns that identity is partly given and partly forged through courageous habit."
+						},
+						"Knowledge": {
+							"Description": "These pages connect existence, personality, knowledge, and moral contrast — a full view of how humans become recognisable to themselves and others."
+						},
+						"Gift": {
+							"Description": "You are promised integration: not perfection, but honesty that lets your gifts serve others without your fractures secretly steering the wheel."
+						},
+						"BibleLegend": {
+							"Description": "From Jacob’s struggle at the river to Paul’s honest catalogue of inner conflict, scripture refuses tidy masks for the human soul."
+						},
+						"LeaderShip": {
+							"Description": "Name your patterns without shame, then choose practices that bend the arc toward compassion. Let self-knowledge deepen responsibility, not excuse."
+						}
+					}
+				}
+			},
+			"6": {
+				"Content": {
+					"Type": ["Case", "Genre", "Book", "Language", "Index", "PreFace", "FlagStone", "FullStory", "Knowledge", "Gift", "BibleLegend", "LeaderShip"],
+					"Content": {
+						"Case": {
+							"Label": ["6", "6", "6"],
+							"Colour": [0, 1, 3],
+							"Colours": ["White", "Blue", "Green"],
+							"Title": "The Book Of Your Morality",
+							"SubTitle": "The Fundamental Stone Of Prime Directives",
+							"Description": "The Good Deeds And Life Experiences Teach Us The Behaviours And Actions That Are Commonly Accepted By Most Or Even All People."
+						},
+						"Genre": {
+							"Name": "Purpose",
+							"Description": "Outlines your inner instructions, missions, and guiding imperatives."
+						},
+						"Book": {
+							"Description": "The Good Deeds And Life Experiences Teach Us The Behaviours And Actions That Are Commonly Accepted By Most Or Even All People."
+						},
+						"Language": {
+							"Description": "A pure origin leads to a disciplined mind, which then crystallizes into a life of justice. This person values truth, clarity, and fairness. Their innocence protects their intentions, their knowledge shapes their decisions, and their respect for law ensures their actions uplift the world around them."
+						},
+						"Index": {
+							"Name": ["PreFace","FlagStone","FullStory","Knowledge","Gift","BibleLegend","LeaderShip"],
+							"Description": []
+						},
+						"PreFace": {
+							"Description": "This book names the good — common decencies that civilisation quietly agrees on and societies cannot survive without."
+						},
+						"FlagStone": {
+							"Description": "You stand at the public square of norms: where experience teaches what most people will bless and what almost everyone will mourn."
+						},
+						"FullStory": {
+							"Name": "The Story Of The Angel",
+							"Description": "A citizen learns through deed and consequence which behaviours enlarge life and which shrink it — wisdom written in shared praise and shared warning."
+						},
+						"Knowledge": {
+							"Description": "Here good deeds and formative experiences are catalogued as moral education: habits, empathy, justice, and the instincts that keep communities humane."
+						},
+						"Gift": {
+							"Description": "You are promised that goodness is learnable — not naïve optimism, but trained perception that recognises life-giving action."
+						},
+						"BibleLegend": {
+							"Description": "Beatitudes, commandments, and the weight of mercy — sacred text repeatedly grounds goodness in relationship with God and neighbour."
+						},
+						"LeaderShip": {
+							"Description": "Practise public kindness, private integrity, and courage to correct your own side first. Let good be ordinary, repeatable, and visible."
+						}
+					}
+				}
+			},
+			"7": {
+				"Content": {
+					"Type": ["Case", "Genre", "Book", "Language", "Index", "PreFace", "FlagStone", "FullStory", "Knowledge", "Gift", "BibleLegend", "LeaderShip"],
+					"Content": {
+						"Case": {
+							"Label": ["7", "7", "7"],
+							"Colour": [1, 3, 4],
+							"Colours": ["Blue", "Green", "Black"],
+							"Title": "The Book Of Your Law",
+							"SubTitle": "The Fundamental Stone Of Promise",
+							"Description": "The Rules And Justice Give Us Assurance Of Fairness And A Promise Of Order In Life, Which Many Believe Is Guaranteed By God."
+						},
+						"Genre": {
+							"Name": "Structure",
+							"Description": "Details the boundaries, ethics, and frameworks you operate within."
+						},
+						"Book": {
+							"Description": "The Rules And Justice Give Us Assurance Of Fairness And A Promise Of Order In Life, Which Many Believe Is Guaranteed By God."
+						},
+						"Language": {
+							"Description": "A mind full of ideas confronts the structure of law while wrestling with the shadow of corruption. This is the story of someone who understands systems deeply — both the order that sustains life and the darkness that threatens it. Their journey is intellectual, moral, and dangerous: wisdom tested by temptation, justice challenged by evil."
+						},
+						"Index": {
+							"Name": ["PreFace","FlagStone","FullStory","Knowledge","Gift","BibleLegend","LeaderShip"],
+							"Description": []
+						},
+						"PreFace": {
+							"Description": "This book treats justice as promise — fairness as assurance and order as a gift that communities dare to believe in."
+						},
+						"FlagStone": {
+							"Description": "You stand where law meets longing: the hunger for rules that protect the weak without crushing the broken."
+						},
+						"FullStory": {
+							"Name": "The Story Of The Knight",
+							"Description": "A seeker studies systems, sees corruption’s cost, and still chooses to uphold balance — wisdom tempered by grief yet undefeated."
+						},
+						"Knowledge": {
+							"Description": "These pages explore rules, assurance, divine guarantee as metaphor, and the human work required when ideals meet institutions."
+						},
+						"Gift": {
+							"Description": "You are promised that justice, imperfectly administered, still beats chaos — and that reform begins where honesty admits failure."
+						},
+						"BibleLegend": {
+							"Description": "Prophets cried for scales that balance; kings were measured by how widows fared — scripture ties justice to the divine concern for the overlooked."
+						},
+						"LeaderShip": {
+							"Description": "Stand for fairness in small places: contracts kept, queues honoured, truth told when it costs. Let your promise be as reliable as you ask others’ to be."
+						}
+					}
+				}
+			},
+			"8": {
+				"Content": {
+					"Type": ["Case", "Genre", "Book", "Language", "Index", "PreFace", "FlagStone", "FullStory", "Knowledge", "Gift", "BibleLegend", "LeaderShip"],
+					"Content": {
+						"Case": {
+							"Label": ["8", "8", "8"],
+							"Colour": [1, 3, 4],
+							"Colours": ["Blue", "Green", "Black"],
+							"Title": "The Book Of Your Universal Plan",
+							"SubTitle": "The Fundamental Stone Of Time",
+							"Description": "The Decisions And Planning Help Identify The Fundamental Choices In Life, Enabling You To Make The Right And Wise Choices That Determine Your Direction."
+						},
+						"Genre": {
+							"Name": "Strategy",
+							"Description": "Charts your long‑term vision, sequencing, and intentional design."
+						},
+						"Book": {
+							"Description": "The Decisions And Planning Help Identify The Fundamental Choices In Life, Enabling You To Make The Right And Wise Choices That Determine Your Direction."
+						},
+						"Language": {
+							"Description": "A thinker who studies order and justice eventually faces the reality of human darkness. Their knowledge reveals both the beauty of structure and the consequences of breaking it. They become a guardian who knows the cost of evil and chooses to uphold balance despite the shadows they’ve seen."
+						},
+						"Index": {
+							"Name": ["PreFace","FlagStone","FullStory","Knowledge","Gift","BibleLegend","LeaderShip"],
+							"Description": []
+						},
+						"PreFace": {
+							"Description": "This book is about decisions in time — sequencing, seasons, and the architecture of a life that can change direction wisely."
+						},
+						"FlagStone": {
+							"Description": "You stand at the calendar’s crossroads: deadlines as disciples, and the quiet truth that destiny is partly which fork you honour."
+						},
+						"FullStory": {
+							"Name": "The Story Of The Lord",
+							"Description": "A planner learns that wisdom is choosing among goods, that delay can be strategy, and that urgency must not erase values."
+						},
+						"Knowledge": {
+							"Description": "Here planning is studied as moral technology: goals, trade-offs, review cycles, and the signals that warn when a path is stealing your future."
+						},
+						"Gift": {
+							"Description": "You are promised agency inside limits — not control of everything, but authorship of enough to live without constant regret."
+						},
+						"BibleLegend": {
+							"Description": "Seasons for planting and harvest, times spoken of as gifts — sacred narrative respects timing as part of trust rather than panic."
+						},
+						"LeaderShip": {
+							"Description": "Schedule rest as seriously as work, revisit major decisions with mentors, and refuse permanent answers to temporary problems."
+						}
+					}
+				}
+			},
+			"9": {
+				"Content": {
+					"Type": ["Case", "Genre", "Book", "Language", "Index", "PreFace", "FlagStone", "FullStory", "Knowledge", "Gift", "BibleLegend", "LeaderShip"],
+					"Content": {
+						"Case": {
+							"Label": ["9", "9", "9"],
+							"Colour": [2, 3, 4],
+							"Colours": ["Red", "Green", "Black"],
+							"Title": "The Book Of Your Resistance",
+							"SubTitle": "The Fundamental Stone Of Evil",
+							"Description": "The Evil And Death Teach Us Which Behaviours And Actions Are Harmful And Therefore Rejected By Most If Not All People."
+						},
+						"Genre": {
+							"Name": "Shadow",
+							"Description": "Illuminates the forces that block, challenge, or refine your growth."
+						},
+						"Book": {
+							"Description": "The Evil And Death Teach Us Which Behaviours And Actions Are Harmful And Therefore Rejected By Most If Not All People."
+						},
+						"Language": {
+							"Description": "A heart full of love enters the realm of justice and confronts the presence of evil. This person’s compassion is tested by corruption; their kindness must survive betrayal, guilt, or loss. Their story is one of emotional strength — love that refuses to die even when surrounded by darkness, and justice that rises from pain to restore balance."
+						},
+						"Index": {
+							"Name": ["PreFace","FlagStone","FullStory","Knowledge","Gift","BibleLegend","LeaderShip"],
+							"Description": []
+						},
+						"PreFace": {
+							"Description": "This book names resistance, shadow, and evil as teachers — not glorified, but faced so harm can be refused with clear eyes."
+						},
+						"FlagStone": {
+							"Description": "You stand at the edge where love has seen corruption and justice has tasted grief — the place courage is forged."
+						},
+						"FullStory": {
+							"Name": "The Story Of The Devil",
+							"Description": "A survivor learns to recognise manipulation, cruelty, and self-destruction in their many masks, choosing boundaries that protect compassion without erasing it."
+						},
+						"Knowledge": {
+							"Description": "These pages catalogue what societies reject: behaviours that wound, patterns that kill trust, and the psychology of harm that must be studied to be stopped."
+						},
+						"Gift": {
+							"Description": "You are promised clarity — that naming darkness reduces its spell, and that moral courage often begins with a quiet no."
+						},
+						"BibleLegend": {
+							"Description": "Warnings, lament, and the cost of hard hearts — scripture tells evil’s story honestly so communities remember what not to become."
+						},
+						"LeaderShip": {
+							"Description": "Reject harm in yourself first: confess patterns that wound, seek help without pride, and ally with those who repair rather than revenge."
+						}
+					}
+				}
+			}
+		}
+	}
+}
